@@ -4,9 +4,9 @@
 
 [Redfin Clone live]()
 
-+ Feature list
-+ Schema
-+ Sample State
-+ Frontend Routes
-+ Backend Routes
++ [Feature list](Feature-List)
++ [Schema](Schema)
++ [Sample State](Sample-State)
++ [Frontend Routes](Frontend-Routes)
++ [Backend Routes](Backend-Routes)
 
