@@ -5,12 +5,12 @@
         1: {
           id: 1,
           listing_agent_id: 10885,
-          status: pending
+          status: 'pending'
           address: "180 Geary street",
-          city: san francisco,
-          state: CA,
+          city: 'san francisco',
+          state: 'CA',
           zip: 94122,
-          type: apartment,
+          type: 'apartment',
           price: 1,000,000,
           beds: 5,
           baths: 2,
@@ -26,12 +26,12 @@
         2: {
           id: 2,
           listing_agent_id: 18,
-          status: sale
+          status: 'sale'
           address: "30 Santa Clara Ave",
-          city: san francisco,
-          state: CA,
+          city: 'san francisco',
+          state: 'CA',
           zip: 94127,
-          type: Single Family Residential,
+          type: 'Single Family Residential',
           price: 5,000,000,
           beds: 4,
           baths: 4,
