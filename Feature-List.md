@@ -9,25 +9,27 @@
   + User can't use certain feature without logging in
 
 
+### 3. Listings - CRUD(12/25  3 days)
 
-### 3. Appointments -CRUD
+   + users can see the listings index page.
+   + users can see one listing by click.
+   + users can create/edit/update/delete listings.
+
+
+### 4. Appointments - CRUD(12/29 3 days)
 
   + logged in user can make an appointments with listing agent to tour the property
   + logged in user can update and delete their appointments.
 
-
-### 4. Favorites - CRUD
-   + logged in user can heart a listing from the index page or show page.
-   + logged in user can see their favorites under a button.
-   + logged in user can remove favorites from favorites table
  
-### 5. Interactive Map
+### 5. Interactive Map(1/1 2 days)
 
   + In the search index page user can see all the listings in map area.
   + User can zoom in zoom out to see wider area listings
 
-### 6. Search
-  + user can search properties by zip_code, address, city, state and also by agent
+### 6. Search(1/2 3days)
+
+  + User can search properties by zip_code, address, city, state and also by agent
 
 
 ### 7.  Production README (1/13/2023, 0.5 days)
