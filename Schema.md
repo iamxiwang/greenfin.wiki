@@ -18,7 +18,7 @@
 
 ---
 
-## `Feeds`
+## `Listings`
 
 
 |     Column Name    |  Data Type  |          Details         |
@@ -65,7 +65,7 @@
 | `status`         | string    |                       |
 | `price`          | integer   |                       |
 | `type`           | string    |                       |
-| `sqft`          | integer   |                       |
+| `sqft`           | integer   |                       |
 | `lot size`       | integer   |                       |
 | `year built`     | integer   |                       |
 | `created at`     | datetime  |                       |
@@ -78,15 +78,15 @@
 
 ---
 
-## Feeds Imgaes
+## Listings Imgaes
 
 | Column Name | Data Type |         Details         |
 |:-----------:|:---------:|:-----------------------:|
 | `id`        | integer   | not null                |
-| `feed_id`   | bigint    | not null, ref: feeds.id |
+| `listing_id`| bigint    | not null, ref: feeds.id |
 | `img_url`   | text      | not null                |
 
-+ t.references feed_id, unique: true, null: false
++ t.references listing_id, unique: true, null: false
 
 ---
 
@@ -97,7 +97,7 @@
 | `id`          | integer   | pk, not null           |
 | `agent_id`    | bigint    | not null, ref: user.id |
 | `user_id`     | bigint    | not null, ref: user.id |
-| `feed_id`     | bigint    | not null, ref: feed.id |
+| `listing_id`  | bigint    | not null, ref: feed.id |
 | `appointment` | datetime  | not null               |
 | `message`     | text      |                        |
 | `canceled`    | boolean   | not null               |
