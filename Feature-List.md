@@ -1,6 +1,6 @@
 # Feature List
 
-### 1. Hosting on Heroku
+###  1. Hosting on Heroku
 
 ### 2. User Auth(12/23/2022 2 days)
 
