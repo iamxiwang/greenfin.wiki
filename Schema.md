@@ -28,7 +28,7 @@
 | `status`           |   string   |         not null         |
 | `street_address`   |   string   |  not null, unique: true  |
 | `city`             |   string   |         not null         |
-| `state_id`         |   integer  | not null, ref: states.id |
+| `state`            |   integer  |         not null         |
 | `zip`              |   integer  |         not null         |
 | `type`             |   string   |         not null         |
 | `price`            |   integer  |         not null         |
@@ -38,7 +38,7 @@
 | `lot`              |   integer  |         not null         |
 | `listing_date`     |  datetime  |         not null         |
 | `description`      | text(2000) |                          |
-| `face_img_url`     |   string   |         not null         |
+| `index_img_url`    |   string   |         not null         |
 | `garage`           |   integer  |         not null         |
 | `built_year`       |   integer  |         not null         |
 
