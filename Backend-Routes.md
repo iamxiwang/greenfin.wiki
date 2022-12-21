@@ -19,13 +19,5 @@
    + `POST  /api/listings` - (creates a list)
    + `PATCH /api/listings/:id` - (edit and update a list)
    + `DELETE /api/listings/:id` - (remove a list)
----
 
-## Frontend Routes
-
-   + `/`  splash page
-   + `/listings/buy` - listings for sale and map
-   + `/listings/new` - create a listing
-   + `/listings/:listId` - show a list
-   + `/listings/:listId/edit` - update a list
 
