@@ -22,17 +22,17 @@
   + logged in user can update and delete their appointments.
 
  
-### 5. Interactive Map(1/1 2 days)
+### 5. Interactive Map(1/2 3 days)
 
   + In the search index page user can see all the listings in map area.
   + User can zoom in zoom out to see wider area listings
 
-### 6. Search(1/2 3days)
+### 6. Search(1/5 3 days)
 
   + User can search properties by zip_code, address, city, state and also by agent
 
 
-### 7.  Production README (1/13/2023, 0.5 days)
+### 7.  Production README (1/13/2023, 1 days)
 
 
 #### Bonus
