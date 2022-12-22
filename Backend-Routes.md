@@ -21,10 +21,10 @@
    + `PATCH /api/users/:user_id/listings/:listing_id` - edit and update a list
    + `DELETE /api/users/:user_id/listings/:listing_id` - remove a list
 
-###  appointments
+###  appointments- currentUser has to match the author_id
 
-   + `POST   /api/users/:user_id/appointments` -create a appointment under an user account
-   + `PATCH  /api/users/:user_id/appointments/:appointment_id` - edit and update a existing appointment under an user account
-   + `DELETE /users/:user_id/appointments/:id`   - destroy appointments
+   + `POST   /api/appointments` -create a appointment under an user account
+   + `PATCH  /api/appointments/:appointment_id` - edit and update a existing appointment under an user account
+   + `DELETE /appointments/:id`   - destroy appointments
 
 
