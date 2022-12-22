@@ -4,7 +4,7 @@
 ## API  Endpoints
 
 ### users
-   + `GET /api/users/:user_Id` - show user information
+   + `GET /api/users/:user_id` - show user information
    + `NEW  /api/users/new` -renders the "Sign Up" form
    + `POST /api/users` - sign up
 
