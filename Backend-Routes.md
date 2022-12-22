@@ -17,9 +17,9 @@
 
    + `GET   /api/listings `  - show all listings
    + `GET   /api/listings/:listing_id` - show a list
-   + `POST  /api/users/:user_id/listings` - creates a list
-   + `PATCH /api/users/:user_id/listings/:listing_id` - edit and update a list
-   + `DELETE /api/users/:user_id/listings/:listing_id` - remove a list
+   + `POST  /api/listings` - creates a list
+   + `PATCH /api/listings/:listing_id` - edit and update a list
+   + `DELETE /api/listings/:listing_id` - remove a list
 
 ###  appointments- currentUser has to match the author_id
 
