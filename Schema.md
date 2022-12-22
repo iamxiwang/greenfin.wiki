@@ -96,7 +96,7 @@
 |---------------|:---------:|:----------------------:|
 | `id`          |  integer  |      pk, not null      |
 | `agent_id`    |   bigint  | not null, ref: user.id |
-| `user_id`     |   bigint  | not null, ref: user.id |
+| `author_id`   |   bigint  | not null, ref: user.id |
 | `listing_id`  |   bigint  | not null, ref: feed.id |
 | `appointment` |  datetime |        not null        |
 | `message`     |    text   |                        |
