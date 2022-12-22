@@ -57,7 +57,7 @@
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | `id`             | integer   | not null, primary key |
-| `user id`        | bigint    | not null, foreign key |
+| `user_id`        | bigint    | not null, foreign key |
 | `street address` | string    |                       |
 | `city`           | string    |                       |
 | `state`          | string    |                       |
