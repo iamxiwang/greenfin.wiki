@@ -56,7 +56,7 @@
 
 ---
 
-## Appointments
+## appointments
 
 | column name   | data type |         details        |
 |---------------|:---------:|:----------------------:|
@@ -66,7 +66,7 @@
 | `listing_id`  |   bigint  | not null, foreign key  |
 | `appointment` |  datetime |        not null        |
 | `message`     |    text   |                        |
-| `canceled`    |  boolean  |        not null        |
+| `cancelled`   |  boolean  |        not null        |
 
 foreign key on agent_id  point to users table id column, unique: true, indexed
 foreign key on author_id point to users table id column, unique: true, indexed
@@ -74,7 +74,7 @@ foreign key on listing_id point to listings table id column, unique: true, index
 
 ---
 
-## agent
+## agents
 
 | column name | data type |         details        |
 |-------------|:---------:|:----------------------:|
