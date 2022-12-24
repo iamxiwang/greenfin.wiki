@@ -56,13 +56,13 @@
           email: "hungryhippo@yahoo.com"
         }
       },
-      appointments: {
+      tours: {
           32: {
           id: 100,
           agentId: 435,
           authorId: 889,
           listingId: 98789,
-          appointment: 2024-10-09,
+          tour_time: 2024-10-09,
           message: null,
           cancelled: false
           },
@@ -71,7 +71,7 @@
           agentId: 910,
           authorId: 1234,
           listingId: 8765,
-          appointment: 2023-05-30,
+          tour_time: 2023-05-30,
           message: null,
           cancelled: false
           }
