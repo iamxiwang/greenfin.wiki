@@ -56,7 +56,7 @@
 
 ---
 
-## appointments
+## tours
 
 | column name   | data type |         details        |
 |---------------|:---------:|:----------------------:|
@@ -64,7 +64,7 @@
 | `agent_id`    |   bigint  | not null, foreign key  |
 | `author_id`   |   bigint  | not null, foreign key  |
 | `listing_id`  |   bigint  | not null, foreign key  |
-| `appointment` |  datetime |        not null        |
+| `tour_time`   |  datetime |        not null        |
 | `message`     |    text   |                        |
 | `cancelled`   |  boolean  |        not null        |
 
