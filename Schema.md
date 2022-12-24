@@ -68,9 +68,9 @@
 | `message`     |    text   |                        |
 | `cancelled`   |  boolean  |        not null        |
 
-foreign key on agent_id  point to users table id column, unique: true, indexed
-foreign key on author_id point to users table id column, unique: true, indexed
-foreign key on listing_id point to listings table id column, unique: true, indexed
++ foreign key on agent_id  point to users table id column, unique: true, indexed
++ foreign key on author_id point to users table id column, unique: true, indexed
++ foreign key on listing_id point to listings table id column, unique: true, indexed
 
 ---
 
