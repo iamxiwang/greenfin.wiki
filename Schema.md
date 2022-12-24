@@ -10,9 +10,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on username, unique: true
-+ index on email, unique: true
-+ index on session_token, unique: true
++ index on `username`, unique: true
++ index on `email`, unique: true
++ index on `session_token`, unique: true
 + has_many likes
 + has_many saves
 
@@ -48,11 +48,11 @@
 | `estimate`         |   integer  |        not null        |
 | `price_per_sqft`   |   integer  |        not null        |
 
-+ foreign key on listing_agent_id reference to users.id
-+ index on stress_address, unique: true
++ foreign key on `listing_agent_id` reference to `users` table primary key
++ index on `stress_address`, unique: true
 + index on city
 + index on state
-+ has_many favorits
++ has_many favorites
 
 ---
 
@@ -68,9 +68,9 @@
 | `message`     |    text   |                        |
 | `cancelled`   |  boolean  |        not null        |
 
-+ foreign key on agent_id  point to users table id column, unique: true, indexed
-+ foreign key on author_id point to users table id column, unique: true, indexed
-+ foreign key on listing_id point to listings table id column, unique: true, indexed
++ foreign key on `agent_id`  point to `users` table primary key, unique: true, indexed
++ foreign key on `author_id` point to `users` table primary key, unique: true, indexed
++ foreign key on `listing_id` point to `listings` table primary key, unique: true, indexed
 
 ---
 
@@ -81,7 +81,7 @@
 | `id`        |  integer  | not null, primary key  |
 | `agent_id`  |   bigint  |      not null          |
 
-+ foreign key on agent_id, point to users table id column, unique: true, null: false, indexed
++ foreign key on `agent_id`, point to `users` table primary key, unique: true, null: false, indexed
 
 
 
