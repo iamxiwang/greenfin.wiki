@@ -18,75 +18,41 @@
 
 ---
 
-## `Listings`
+## `listings`
 
 
-| column Name        |  data type |          details         |
-|--------------------|:----------:|:------------------------:|
-| `id`               |   integer  |         not null         |
-| `listing_agent_id` |   bigint   |  not null, ref: users.id |
-| `status`           |   string   |         not null         |
-| `street_address`   |   string   |  not null, unique: true  |
-| `city`             |   string   |         not null         |
-| `state`            |   integer  |         not null         |
-| `zip`              |   integer  |         not null         |
-| `type`             |   string   |         not null         |
-| `price`            |   integer  |         not null         |
-| `bed`              |   integer  |         not null         |
-| `bath`             |    float   |         not null         |
-| `sqft`             |   integer  |         not null         |
-| `lot`              |   integer  |         not null         |
-| `listing_date`     |  datetime  |         not null         |
-| `description`      | text(2000) |                          |
-| `index_img_url`    |   string   |         not null         |
-| `garage`           |   integer  |         not null         |
-| `built_year`       |   integer  |         not null         |
+| column Name        |  data type |         details        |
+|--------------------|:----------:|:----------------------:|
+| `id`               |   bigint   |  not null, primary key |
+| `listing_agent_id` |   bigint   |        not null        |
+| `status`           |   string   |        not null        |
+| `street_address`   |   string   | not null, unique: true |
+| `city`             |   string   |        not null        |
+| `state`            |   integer  |        not null        |
+| `zip`              |   integer  |        not null        |
+| `property_type`    |   string   |        not null        |
+| `price`            |   integer  |        not null        |
+| `beds`             |   integer  |        not null        |
+| `baths`            |    float   |        not null        |
+| `sqft`             |   integer  |        not null        |
+| `lot`              |   integer  |        not null        |
+| `listing_date`     |  datetime  |        not null        |
+| `description`      | text(2000) |                        |
+| `index_img_url`    |   string   |        not null        |
+| `garage`           |   integer  |        not null        |
+| `year_built`       |   integer  |        not null        |
+| `lat`              |    float   |        not null        |
+| `long`             |    float   |        not null        |
+| `time_on_redfin`   |   integer  |        not null        |
+| `est_mo_payment`   |   integer  |        not null        |
+| `estimate`         |   integer  |        not null        |
+| `price_per_sqft`   |   integer  |        not null        |
 
-+ t.references on listing_agent_id 
++ foreign key on listing_agent_id reference to users.id
 + index on stress_address, unique: true
 + index on city
 + index on state
 + has_many favorits
-
-
----
-
-## Searches
-
-
-| column name      | data type | details               |
-|------------------|-----------|-----------------------|
-| `id`             | integer   | not null, primary key |
-| `user_id`        | bigint    | not null, foreign key |
-| `street address` | string    |                       |
-| `city`           | string    |                       |
-| `state`          | string    |                       |
-| `post code`      | integer   |                       |
-| `status`         | string    |                       |
-| `price`          | integer   |                       |
-| `type`           | string    |                       |
-| `sqft`           | integer   |                       |
-| `lot size`       | integer   |                       |
-| `year built`     | integer   |                       |
-| `created at`     | datetime  |                       |
-| `updated at`     | datetime  |                       |
-
-+ index on street address, unique: true
-+ index on city
-+ index on state
-+ index on post_code
-
----
-
-## Listings Imgaes
-
-| column name  | data type |         details         |
-|--------------|:---------:|:-----------------------:|
-| `id`         |  integer  |         not null        |
-| `listing_id` |   bigint  | not null, ref: feeds.id |
-| `img_url`    |    text   |         not null        |
-
-+ t.references listing_id, unique: true, null: false
 
 ---
 
@@ -94,24 +60,28 @@
 
 | column name   | data type |         details        |
 |---------------|:---------:|:----------------------:|
-| `id`          |  integer  |      pk, not null      |
-| `agent_id`    |   bigint  | not null, ref: user.id |
-| `author_id`   |   bigint  | not null, ref: user.id |
-| `listing_id`  |   bigint  | not null, ref: feed.id |
+| `id`          |   bigint  | not null, primary key  |
+| `agent_id`    |   bigint  | not null, foreign key  |
+| `author_id`   |   bigint  | not null, foreign key  |
+| `listing_id`  |   bigint  | not null, foreign key  |
 | `appointment` |  datetime |        not null        |
 | `message`     |    text   |                        |
 | `canceled`    |  boolean  |        not null        |
 
+foreign key on agent_id  point to users table id column, unique: true, indexed
+foreign key on author_id point to users table id column, unique: true, indexed
+foreign key on listing_id point to listings table id column, unique: true, indexed
+
 ---
 
-## Agent
+## agent
 
 | column name | data type |         details        |
 |-------------|:---------:|:----------------------:|
-| `id`        |  integer  |      pk, not null      |
-| `agent_id`  |   bigint  | not null, ref: user.id |
+| `id`        |  integer  | not null, primary key  |
+| `agent_id`  |   bigint  |      not null          |
 
-+ t.reference agent_id, unique: true, null: false
++ foreign key on agent_id, point to users table id column, unique: true, null: false, indexed
 
 
 
