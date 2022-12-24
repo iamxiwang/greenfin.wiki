@@ -1,5 +1,6 @@
 # Feature List
-
+## Greenfin is a real estate listing website, a clone of Redfin.com
+---
 ###  1. Hosting on Heroku
 
 ### 2. User Auth(12/23/2022 2 days)
