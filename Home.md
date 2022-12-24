@@ -1,4 +1,4 @@
-##  Welcome to the Redfin wiki!
+##  Welcome to the Greenfin wiki! Greenfin is a real estate listing website, a clone of Redfin.com
 
 # Redfin Clone Design Documents
 
