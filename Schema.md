@@ -42,7 +42,7 @@
 | `garage`           |   integer  |        not null        |
 | `year_built`       |   integer  |        not null        |
 | `lat`              |    float   |        not null        |
-| `long`             |    float   |        not null        |
+| `lng`              |    float   |        not null        |
 | `time_on_greenfin` |   integer  |        not null        |
 | `est_mo_payment`   |   integer  |        not null        |
 | `greenfin_estimate`|   integer  |        not null        |
