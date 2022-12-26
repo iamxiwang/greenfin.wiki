@@ -31,7 +31,7 @@
 | `state`            |   integer  |        not null        |
 | `zip`              |   integer  |        not null        |
 | `property_type`    |   string   |        not null        |
-| `price`            |   integer  |        not null        |
+| `list_price`       |   integer  |        not null        |
 | `beds`             |   integer  |        not null        |
 | `baths`            |    float   |        not null        |
 | `sqft`             |   integer  |        not null        |
@@ -43,9 +43,9 @@
 | `year_built`       |   integer  |        not null        |
 | `lat`              |    float   |        not null        |
 | `long`             |    float   |        not null        |
-| `time_on_redfin`   |   integer  |        not null        |
+| `time_on_greenfin` |   integer  |        not null        |
 | `est_mo_payment`   |   integer  |        not null        |
-| `estimate`         |   integer  |        not null        |
+| `greenfin_estimate`|   integer  |        not null        |
 | `price_per_sqft`   |   integer  |        not null        |
 
 + foreign key on `listing_agent_id` reference to `users` table primary key
