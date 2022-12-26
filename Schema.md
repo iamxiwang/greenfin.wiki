@@ -24,7 +24,7 @@
 | column Name        |  data type |         details        |
 |--------------------|:----------:|:----------------------:|
 | `id`               |   bigint   |  not null, primary key |
-| `agent_id`.        |   bigint   |        not null        |
+| `agent_id`         |   bigint   |        not null        |
 | `status`           |   string   |        not null        |
 | `street_address`   |   string   | not null, unique: true |
 | `city`             |   string   |        not null        |
