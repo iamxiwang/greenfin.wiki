@@ -28,17 +28,17 @@
 | `status`           |   string   |        not null        |
 | `street_address`   |   string   | not null, unique: true |
 | `city`             |   string   |        not null        |
-| `state`            |   integer  |        not null        |
+| `state`            |   string   |        not null        |
 | `zip`              |   integer  |        not null        |
 | `property_type`    |   string   |        not null        |
 | `list_price`       |   integer  |        not null        |
 | `beds`             |   integer  |        not null        |
-| `baths`            |    float   |        not null        |
+| `baths`            |   integer  |        not null        |
 | `sqft`             |   integer  |        not null        |
 | `lot`              |   integer  |        not null        |
 | `listing_date`     |  datetime  |        not null        |
 | `description`      | text(2000) |                        |
-| `index_img_url`    |   string   |        not null        |
+| `img_url`          |   string   |        not null        |
 | `garage`           |   integer  |        not null        |
 | `year_built`       |   integer  |        not null        |
 | `lat`              |    float   |        not null        |
