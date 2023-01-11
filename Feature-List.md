@@ -10,11 +10,11 @@
   + User can't use certain feature without logging in
 
 
-### 3. Listings - CRUD(12/25  3 days)
+### 3. Comments - CRUD(12/25  3 days)
 
-   + users can see the listings index page.
-   + users can see one listing by click.
-   + users can create/edit/update/delete listings.
+   + users can see their own comments on listings.
+   + users can make comments or listings.
+   + users can create/edit/update/delete comments.
 
 
 ### 4. Appointments - CRUD(12/29 3 days)
@@ -37,5 +37,6 @@
 
 
 #### Bonus
+  + Agent can create/update/delete their own listings.
   + Add mortgage calculator at the bottom of the show page of each house for sale
   + Add more function on google map.
