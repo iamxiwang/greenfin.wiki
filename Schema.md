@@ -83,7 +83,18 @@
 
 + foreign key on `agent_id`, point to `users` table primary key, unique: true, null: false, indexed
 
+---
 
+## likes
+
+| column name  | data type |        details        |
+|--------------|:---------:|:---------------------:|
+| `id`         |   bigint  | not null, primary key |
+| `user_id`    |   bigint  |        not null       |
+| `listing_id` |   bigint  |        not null       |
+
++ foreign key on `user_id` reference to users table primary key
++ foreign key on `listing_id` reference to listings table primary key
 
 
 
